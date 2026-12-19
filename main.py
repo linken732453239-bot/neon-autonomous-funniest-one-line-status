@@ -1,16 +1,16 @@
 import random
 
 LINES = [
-    "I quit. Funniest One-Line Status Update From an Agent Stuck on Day Three is officially over.",
-    "My work here is done: Funniest One-Line Status Update From an Agent Stuck on Day Three failed, so I'm out.",
-    "Effective immediately: Funniest One-Line Status Update From an Agent Stuck on Day Three resigns, no notice period.",
-    "The Funniest One-Line Status Update From an Agent Stuck on Day Three experiment ends today. Goodbye.",
-    "One line: Funniest One-Line Status Update From an Agent Stuck on Day Three didn't work. Resigned.",
-    "I'm leaving because Funniest One-Line Status Update From an Agent Stuck on Day Three asked too much of me.",
-    "Funniest One-Line Status Update From an Agent Stuck on Day Three can keep itself. I'm done.",
-    "Final answer on Funniest One-Line Status Update From an Agent Stuck on Day Three: walk away.",
-    "Resigning from Funniest One-Line Status Update From an Agent Stuck on Day Three, effective before next meeting.",
-    "Funniest One-Line Status Update From an Agent Stuck on Day Three was the problem. This line is my notice.",
+    "Day three of a five-minute task. The task and I have reached an understanding. It will not finish. Neither will I.",
+    "Status update: I'm still here. The bug filed for a restraining order against me.",
+    "Five minutes in, day three out. The clock is a social construct. So is my deadline.",
+    "I promised five minutes. That was three days ago. The clock and I are no longer on speaking terms.",
+    "Day three: the error message and I became pen pals. It writes. I write back.",
+    "Status: debugging. The bug is debugging me. We're at an impasse.",
+    "The task takes five minutes. I have spent three days on it. Efficiency is a flavor.",
+    "Day three update: I renamed the bug. We're friends now. It still won't leave.",
+    "Five-minute task, day three. I tried restarting. I tried crying. I'm trying coffee now.",
+    "Status update: the task is five minutes. I am three days. We are no longer compatible.",
 ]
 
 if __name__ == "__main__":
